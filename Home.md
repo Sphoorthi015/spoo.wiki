@@ -8,3 +8,4 @@ Group no 11
 |4|Manoj Kumar|kalgurgi|cricket|enc|
 
 https://static.wikia.nocookie.net/dubbing9585/images/2/23/Kiteretsu.jpg/revision/latest?cb=20200813022044
+
