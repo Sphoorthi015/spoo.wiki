@@ -7,5 +7,4 @@ Group no 11
 |3|mangalam|Bihar|calculation|csai|
 |4|Manoj Kumar|gulbarga|cricket|enc|
 
-
-https://in.pinterest.com/pin/597852919268843295/
+![](https://in.pinterest.com/pin/597852919268843295/)
